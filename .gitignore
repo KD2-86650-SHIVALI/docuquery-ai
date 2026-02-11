@@ -1,0 +1,19 @@
+# Spring Boot
+docuquery-api/target/
+*.class
+*.jar
+
+# React
+docuquery-ai-frontend/node_modules/
+docuquery-ai-frontend/dist/
+
+# IDE
+.idea/
+.settings/
+.project
+.classpath
+.metadata/
+*.iml
+
+# Secrets
+.env

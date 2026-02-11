@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: #1e293b;
+  padding: 16px 24px;
+  border-bottom: 1px solid #334155;
+}
+
+.header h1 {
+  font-size: 24px;
+  color: #38bdf8;
+}
+
+.header p {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 300px;
+  background: #1e293b;
+  padding: 16px;
+  border-right: 1px solid #334155;
+  overflow-y: auto;
+}
+
+.chat-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dropzone {
+  border: 2px dashed #475569;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-bottom: 12px;
+}
+
+.dropzone:hover, .dropzone.active {
+  border-color: #38bdf8;
+  background: #1e3a5f;
+}
+
+.dropzone p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.dropzone small {
+  color: #64748b;
+}
+
+.upload-message {
+  font-size: 13px;
+  padding: 8px;
+  text-align: center;
+}
+
+.upload-section h3, .doc-list h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #38bdf8;
+}
+
+.doc-list {
+  margin-top: 20px;
+}
+
+.doc-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 6px;
+}
+
+.doc-item:hover {
+  background: #334155;
+}
+
+.doc-item.active {
+  background: #0c4a6e;
+  border: 1px solid #38bdf8;
+}
+
+.doc-icon {
+  font-size: 24px;
+}
+
+.doc-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-info strong {
+  font-size: 14px;
+}
+
+.doc-info small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.no-docs {
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
+
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.chat-header {
+  padding: 12px 20px;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+.chat-header h3 {
+  font-size: 16px;
+  color: #38bdf8;
+}
+
+.messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.empty-chat {
+  text-align: center;
+  color: #64748b;
+  margin-top: 100px;
+  font-size: 18px;
+}
+
+.message {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  max-width: 80%;
+}
+
+.message.user {
+  background: #0c4a6e;
+  margin-left: auto;
+}
+
+.message.assistant {
+  background: #1e293b;
+  border: 1px solid #334155;
+}
+
+.role {
+  font-size: 12px;
+  color: #94a3b8;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.message p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.typing {
+  color: #38bdf8;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.input-area {
+  display: flex;
+  padding: 16px 20px;
+  background: #1e293b;
+  border-top: 1px solid #334155;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-area input:focus {
+  border-color: #38bdf8;
+}
+
+.input-area button {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  background: #0284c7;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.input-area button:hover {
+  background: #0369a1;
+}
+
+.input-area button:disabled {
+  background: #334155;
+  cursor: not-allowed;
+}
+
+.no-doc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #64748b;
+}
